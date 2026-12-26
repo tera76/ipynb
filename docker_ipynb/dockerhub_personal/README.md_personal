@@ -1,0 +1,36 @@
+
+ù
+A  115  sudo docker start 88310f8b962b
+  116  sudo docker stop 88310f8b962b
+  117  sudo snap services docker
+  118  sudo snap disable docker
+  119  sudo snap stop docker
+  120  docker ps -a
+  121  docker ps .a
+  122  sudo snap start docker
+  123  docker ps .a
+  124  docker ps -a
+  125  sudo snap enable docker
+  126  docker ps -a
+  127  sudo snap start docker
+  128  docker ps -a
+  129  sudo docker ps -a
+  130  sudo docker start 88310f8b962b
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+iqqq

@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.Trash-*/
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+.venv/
+venv/
